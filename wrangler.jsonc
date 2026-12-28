@@ -1,0 +1,25 @@
+{
+  // MyMoney — Cloudflare Workers + Static Assets + D1 Cloud Sync Configuration
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mymoney-app",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-28",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "MYMONEY_DB",
+      "database_name": "mymoney-sync-db",
+      // Replace with the database_id printed by: npx wrangler d1 create mymoney-sync-db
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+    }
+  ]
+}

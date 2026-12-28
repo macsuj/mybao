@@ -1,0 +1,40 @@
+{
+  "id": "./",
+  "name": "MyMoney — Personal Expense & Card Tracker",
+  "short_name": "MyMoney",
+  "description": "Offline-first personal expense, income, wallet, Alipay/WeChat Pay & credit card tracker",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF2F7",
+  "theme_color": "#DCE5F2",
+  "icons": [
+    {
+      "src": "assets/icons/mascot.png",
+      "sizes": "320x320",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "จดรายการด่วน",
+      "short_name": "จดด่วน",
+      "url": "./index.html?mode=add",
+      "icons": [{ "src": "assets/icons/mascot.png", "sizes": "320x320" }]
+    },
+    {
+      "name": "สแกนสลิป / QR",
+      "short_name": "สแกนสลิป",
+      "url": "./index.html?mode=scan",
+      "icons": [{ "src": "assets/icons/action_scan.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "วางข้อความสลิป",
+      "short_name": "วางสลิป",
+      "url": "./index.html?mode=paste",
+      "icons": [{ "src": "assets/icons/action_paste.png", "sizes": "192x192" }]
+    }
+  ]
+}
